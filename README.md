@@ -1,1 +1,1 @@
-This is my first respository for a testing
+I'm Sadikshya,a student inquisitive about coding
